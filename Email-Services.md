@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is still under active development and is subject to change. 
+
 This guide will walk you through the steps required to integrate Juno’s email microservice into your project. By following this documentation, your team will be able to set up, configure, and send emails directly through Juno’s API.
 
 The [Juno Documentation(https://linktoprivatenotion.com) serves as a way to make HTTP requests to Juno without the need for an SDK or CLI. When a new release of Juno is deployed, all documentation will be automatically regenerated to ensure it stays up to date.
