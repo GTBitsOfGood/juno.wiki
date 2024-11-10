@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is still under active development and is subject to change. 
+
 This guide will show you how to register your project with Juno using the Juno API. Once your project is registered, you’ll be able to use Juno's services, like email and file storage.
 
 The [Juno Documentation](https://privatenotionlink.com) serves as a way to make HTTP requests to Juno without the need for an SDK or CLI. When a new release of Juno is deployed, all documentation will be automatically regenerated to ensure it stays up to date.
