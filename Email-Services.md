@@ -30,7 +30,7 @@ To prevent your emails from being marked as spam, you need to register your doma
 
 Next, you need to register the sender email address that will appear in the "From" field of your emails.
 
-- **Using Juno API:** Send a `POST` request to `/juno/email/sender/register` using [Juno Documentation deployment](https://linktoprivatenotion.com).
+- **Using Juno API:** Send a `POST` request to `/email/sender/register` using [Juno Documentation deployment](https://linktoprivatenotion.com).
 
 ### Step 4: Basic Email Configuration
 
