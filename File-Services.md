@@ -241,7 +241,7 @@ At this stage, you should have all the setups you need to begin managing your fi
 To upload a file:
 
 1. Register your file with Juno → Juno will record the file information to Juno Database and contact the file provider in the request to generate a `presigned URL`
-2. Use this `presigned URL` to upload the file directly to the file provider platform. For more information, please refer to [[S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) or [[Azure SAS](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature)](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature) 
+2. Use this `presigned URL` to upload the file directly to the file provider platform. For more information, please refer to [S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) or [Azure SAS](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature)
 
 The upload method requires the following inputs:
 
@@ -284,7 +284,7 @@ Once you uploaded files, you can now download a file!
 To download a file:
 
 1. Request a `presigned URL` from Juno → Juno will check if the file is registered with Juno Database and contact the file provider in the request to generate a `presigned URL`
-2. Use this `presigned URL` to download the file directly from the file provider platform. For more information, please refer to [[S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) or [[Azure SAS](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature)](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature) 
+2. Use this `presigned URL` to download the file directly from the file provider platform. For more information, please refer to [S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) or [Azure SAS](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature)
 
 The download method requires the following inputs:
 
