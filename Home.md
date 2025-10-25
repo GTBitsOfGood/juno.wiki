@@ -1,1 +1,1 @@
-Welcome to the juno wiki!
+Welcome to the Juno wiki!
