@@ -1,11 +1,13 @@
-Welcome to Juno's Email Service! This guide will walk you through the steps required to integrate Juno’s email microservice into your project. By following this documentation, your team will be able to set up, configure, and send emails directly through Juno’s SDK.
+Welcome to Juno's Email Service! This guide will walk you through the steps required to integrate Juno’s email microservice into your project. 
 
-This guide will focus solely on the Email Service SDK interactions. If you are interested in interacting with the Juno API via Rest, please refer to the [[Juno Documentation](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/)](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/). When a new release of Juno is deployed, all documentation will be automatically regenerated to ensure it stays up to date.
+By following this documentation, your team will be able to set up, configure, and send emails directly through Juno’s SDK.
+
+This guide will focus solely on the Email Service SDK interactions. If you are interested in interacting with the Juno API via REST, please refer to the [Juno Documentation](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/). When a new release of Juno is deployed, all documentation will be automatically regenerated to ensure it stays up to date.
 
 ### Prerequisites
 
 1. **Access to Juno**: Ensure you have access to the Juno SDK. You’ll need an API key specific to your project to interact with the email service.
-2. **Project Registration**: Your project should already be registered in Juno. If it’s not, please refer to the [[Infra Project Registration Guide](https://www.notion.so/External-Infra-Project-Registration-Guide-a256b53789b444aa9d93a3caf27bff88?pvs=21)](https://www.notion.so/External-Infra-Project-Registration-Guide-a256b53789b444aa9d93a3caf27bff88?pvs=21) to get set up.
+2. **Project Registration**: Your project should already be registered in Juno. If it’s not, please refer to the [Infra Project Registration Guide](https://www.notion.so/External-Infra-Project-Registration-Guide-a256b53789b444aa9d93a3caf27bff88?pvs=21) to get set up.
 3. **API Key**: You will need an API key generated for your project. This key allows you to authenticate API requests.
 4. **Install and Import Juno SDK:**
 
@@ -391,7 +393,7 @@ The SDK also performs client-side validation before making API requests. The fo
 
 → A problem occurred on Juno’s side. If this happens, please contact support.
 
-For a full list of possible error codes and detailed descriptions, please refer to the [[Juno Documentation](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/)](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/) or contact the infra team for more information.
+For a full list of possible error codes and detailed descriptions, please refer to the [Juno Documentation](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/) or contact the infra team for more information.
 
 ### **Infra Support**
 
@@ -401,4 +403,4 @@ If you encounter any issues or need help, you can reach out through the followi
 
 ### **Conclusion**
 
-You are now ready to integrate Juno's email service into your project! For more advanced configurations or questions, refer to the [[Juno Documentation](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/)](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/) or reach out to the infra team for support.
+You are now ready to integrate Juno's email service into your project! For more advanced configurations or questions, refer to the [Juno Documentation](https://api-gateway.whitesmoke-cea9a269.eastus.azurecontainerapps.io/docs#/) or reach out to the infra team for support.
