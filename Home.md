@@ -7,4 +7,4 @@ Juno is a microservice-based architecture library that provides abstractions ove
 ### Juno SDK
 Juno SDK is a type-safe, easy-to-use point of access to Juno Infrastructure. The Infra team encourages the use of Juno SDK over other means. Refer to the sidebar to access documentation of the selected services Juno currently offers!
 
-**Thank you for Juno!**
+**Thank you for choosing Juno!**
