@@ -1,4 +1,5 @@
 # Welcome to the Juno Wiki!
+<img width="1100" height="415" alt="Infra" src="https://github.com/user-attachments/assets/ef3fc508-5140-4cbc-9762-30b52c47fe2f" />
 
 
 ### About Juno
