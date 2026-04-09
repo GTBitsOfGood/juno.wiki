@@ -1,4 +1,4 @@
-<img width="1200" height="415" alt="Infra logo Wiki" src="https://github.com/user-attachments/assets/a35f83f0-6127-4e06-a1fc-7184b19fedbc" />
+<img width="900" height="350" alt="Infra logo Wiki (1)" src="https://github.com/user-attachments/assets/4739ed48-bc36-43b7-9484-9017bf528c02" />
 
 # Welcome to Juno
 Juno is a microservice-based architecture library that provides abstractions over commonly repeated work that occurs across the applications of Bits of Good. These could include authentication, emailing, images/file storage buckets, database interactions, and more.
