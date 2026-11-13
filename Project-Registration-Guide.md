@@ -3,7 +3,7 @@
 
 This guide will show you how to register your project with Juno using the Juno API. Once your project is registered, you’ll be able to use Juno's services, like email and file storage.
 
-The [Juno Documentation](https://privatenotionlink.com) serves as a way to make HTTP requests to Juno without the need for an SDK or CLI. When a new release of Juno is deployed, all documentation will be automatically regenerated to ensure it stays up to date.
+The [Juno Documentation](https://juno.bitsofgood.org) serves as a way to make HTTP requests to Juno without the need for an SDK or CLI. When a new release of Juno is deployed, all documentation will be automatically regenerated to ensure it stays up to date.
 
 ### Step 1: Provide Your Email to the Infra Team
 
@@ -23,7 +23,7 @@ With your new Admin credentials, you’ll need to generate API keys for your pro
 
 To generate a new API Key:
 
-1. Go to the interactive [Juno Documentation](https://privatenotionlink.com).
+1. Go to the interactive [Juno Documentation](https://juno.bitsofgood.org).
 2. Find the `/auth/key` `POST` request.
 3. Click on `Try it out` 
 4. Enter your credentials and click `Execute` 
@@ -65,7 +65,7 @@ As with all API keys, you should be using some sort of secure method to store pr
 To use any of Juno’s services, you need to authenticate with your API key.
 
 - **If using the SDK**, your API key will be automatically handled when initialized.
-- **If using the [interactive docs](https://privatenotionlink.com)**, you’ll need to add your API key manually:
+- **If using the [interactive docs](https://juno.bitsofgood.org)**, you’ll need to add your API key manually:
     1. Click the **Authorize** button in the top-right corner of the page.
         
 ![image](https://github.com/user-attachments/assets/f8d09d74-5bb9-4453-ba95-0c3f018a9ec4)
@@ -77,7 +77,7 @@ To use any of Juno’s services, you need to authenticate with your API key.
 
         
 
-You can verify that your project has been correctly registered by sending a test request to one of the Juno services, such as email or file storage, using your newly generated API key. All available endpoints can be found and tested in the [Juno Documentation](https://privatenotionlink.com).
+You can verify that your project has been correctly registered by sending a test request to one of the Juno services, such as email or file storage, using your newly generated API key. All available endpoints can be found and tested in the [Juno Documentation](https://juno.bitsofgood.org).
 
 ### Recovering or Resetting API Keys
 
